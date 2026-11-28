@@ -1,0 +1,13 @@
+{
+  "name": "riipen-pdf-extractor-prototype",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Quick PDF.js prototype to extract all text (and optional layout metadata) from uploaded PDFs",
+  "scripts": {
+    "start": "node server.mjs",
+    "extract": "node extract.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38"
+  }
+}
