@@ -17,6 +17,7 @@ A zero-framework Node.js web app and CLI for extracting play script PDFs with **
 | [test.mjs](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype/test.mjs) | Unit tests covering PDF.js extraction, mocked Ollama/Gemini streams, prefix stripping, number removal, and OCR cleanup |
 | [parsePlay.mjs](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype/parsePlay.mjs) | Earlier deterministic heuristic parser (kept for reference; superseded by AI parsers) |
 | [changes.md](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype/changes.md) | Full architecture diagram, changelog, and problem/solution log |
+| [ARCHITECTURE.md](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype/ARCHITECTURE.md) | Decision-by-decision technical deep dive (algorithms, schemas, regexes, trade-offs) |
 | [API.md](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype/API.md) | REST & NDJSON streaming API reference |
 
 ---

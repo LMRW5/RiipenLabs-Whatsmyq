@@ -10,6 +10,7 @@ A prototype pipeline for extracting text from theatrical play script PDFs and id
 | :--- | :--- |
 | [pdf-extractor-prototype/](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype) | Working Node.js web app, CLI extractor, and test suite |
 | [pdf-extractor-prototype/README.md](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype/README.md) | App-level guide, file-by-file breakdown, and CLI/env usage |
+| [pdf-extractor-prototype/ARCHITECTURE.md](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype/ARCHITECTURE.md) | **Technical deep dive** — decision-by-decision breakdown of every algorithm, schema, and fix |
 | [pdf-extractor-prototype/API.md](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype/API.md) | HTTP endpoints, NDJSON streaming events, and JSON output schema |
 | [pdf-extractor-prototype/changes.md](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/pdf-extractor-prototype/changes.md) | Pipeline architecture, engineering decisions, problems encountered, and fixes |
 | [play_script_pipeline_presentation.md](file:///c:/Users/kkrya/OneDrive/Documents/Riipen%20Labs/play_script_pipeline_presentation.md) | Plain-English 10-slide presentation explaining the target low-cost architecture |
